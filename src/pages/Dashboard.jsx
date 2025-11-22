@@ -134,11 +134,11 @@ function Dashboard() {
             <div className="flex justify-between items-center" style={{ marginBottom: '20px' }}>
               <h3 className="font-secondary font-medium text-[16px] md:text-[20px]" style={{ color: 'var(--colors-fonts)' }}>Other Devices</h3>
               <div className="flex gap-2">
-                <button className="flex items-center rounded-[10px] font-primary font-medium text-[14px]" style={{ background: 'var(--colors-bg-white)', color: 'var(--colors-fonts)', padding: '7px 12px', gap: '7px' }}>
+                <button className="flex items-center rounded-[10px] font-primary font-medium text-[14px]" style={{ background: 'var(--colors-bg-white)', color: 'var(--colors-fonts)', padding: '7px 12px', gap: '7px', whiteSpace: 'nowrap' }}>
                   <img src="/img/priority.svg" alt="" style={{ width: '24px', height: '24px' }} />
                   Priority
                 </button>
-                <button className="flex items-center rounded-[10px] font-primary font-medium text-[14px]" style={{ background: 'var(--colors-bg-white)', color: 'var(--colors-fonts)', padding: '7px 12px', gap: '7px' }}>
+                <button className="flex items-center rounded-[10px] font-primary font-medium text-[14px]" style={{ background: 'var(--colors-bg-white)', color: 'var(--colors-fonts)', padding: '7px 12px', gap: '7px', whiteSpace: 'nowrap' }}>
                   <img src="/img/add-device.svg" alt="" style={{ width: '24px', height: '24px' }} />
                   Add Device
                 </button>
